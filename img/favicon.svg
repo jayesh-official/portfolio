@@ -7,5 +7,5 @@
   </defs>
   <rect width="64" height="64" rx="14" fill="#0b1226"/>
   <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="url(#brand)" stroke-width="2.5" opacity="0.85"/>
-  <text x="32" y="42" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="26" font-weight="700" fill="url(#brand)" text-anchor="middle" letter-spacing="0.5">JM</text>
+  <text x="32" y="32" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="26" font-weight="700" fill="url(#brand)" text-anchor="middle" dominant-baseline="central" text-rendering="geometricPrecision" letter-spacing="0.5">JM</text>
 </svg>

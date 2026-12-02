@@ -23,9 +23,9 @@ ini_set('display_errors', '1');
 const ROOT   = __DIR__ . DIRECTORY_SEPARATOR;
 const DIST   = ROOT . 'dist' . DIRECTORY_SEPARATOR;
 const SITE_URL = 'https://jayesh-official.github.io/portfolio/';
-const SITE_TITLE = 'Jayesh Mangaroliya | PHP / Laravel Backend Developer';
-const SITE_DESC  = 'Portfolio of a PHP / Laravel backend developer specializing in scalable APIs, microservices, databases and high-performance web applications.';
-const SITE_KEYWORDS = 'PHP, Laravel, Backend Developer, REST API, MySQL, Vue.js, PostgreSQL, Redis, AWS, Digital Ocean, Microservices, Web Developer, Portfolio, Jayesh Mangaroliya, Ahmedabad';
+const SITE_TITLE = 'Jayesh Mangaroliya | Senior Laravel &amp; AI Automation Engineer';
+const SITE_DESC  = 'Portfolio of a PHP / Laravel backend engineer specializing in scalable APIs, microservices, databases and high-performance web applications.';
+const SITE_KEYWORDS = 'PHP, Laravel, Backend Engineer, REST API, MySQL, Vue.js, PostgreSQL, Redis, AWS, Digital Ocean, Microservices, Web Engineer, Portfolio, Jayesh Mangaroliya, Ahmedabad';
 const SITE_AUTHOR  = 'Jayesh Mangaroliya';
 const OG_IMAGE = SITE_URL . 'img/avatar.png';
 const TODAY = '2026-09-15';
@@ -72,7 +72,7 @@ $jsonLd = <<<JSON
   "name": "Jayesh Mangaroliya",
   "url": "{$canonical}",
   "image": "{$ogImage}",
-  "jobTitle": "PHP / Laravel Backend Developer",
+  "jobTitle": "Senior Laravel & AI Automation Engineer",
   "description": "{$siteDesc}",
   "email": "mailto:hello@jayesh.dev",
   "address": {

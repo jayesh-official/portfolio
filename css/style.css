@@ -1312,6 +1312,9 @@ body {
   .img-caption p { font-size: 0.82rem; }
   .edu-grid { grid-template-columns: 1fr; }
 }
+@media (max-width: 480px) {
+  .hero-title { min-height: 2.2em; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

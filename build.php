@@ -29,9 +29,9 @@ $html = '<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of a PHP / Laravel backend developer specializing in scalable APIs, microservices, databases and high-performance web applications." />
+  <meta name="description" content="Portfolio of a PHP / Laravel backend engineer specializing in scalable APIs, microservices, databases and high-performance web applications." />
   <meta name="author" content="Jayesh Mangaroliya" />
-  <title>Jayesh Mangaroliya | PHP / Laravel Backend Developer</title>
+  <title>Jayesh Mangaroliya | Senior Laravel &amp; AI Automation Engineer</title>
 
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png" />

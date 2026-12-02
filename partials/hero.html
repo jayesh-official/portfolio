@@ -3,9 +3,56 @@
     <div class="container">
       <div class="row align-items-center g-5">
         <div class="col-lg-7" data-reveal>
-          <div class="hero-tag">
-            <i class="fa-solid fa-bolt"></i> Open to backend / full-stack opportunities
+          <style>
+            .hero-tag-toggle { cursor: pointer; }
+            .hero-tag-caret { font-size: 0.72em; line-height: 1; margin-left: -4px; transition: transform 180ms ease; }
+            .hero-tag-toggle[aria-expanded="true"] .hero-tag-caret { transform: rotate(180deg); }
+            .hero-tag-slot { overflow: hidden; }
+            .hero-tag-more { display: none; opacity: 0; transform: translateY(-4px); transition: opacity 180ms ease, transform 180ms ease; font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.45; color: var(--muted); }
+            .hero-tag-more.is-open { display: block; }
+            .hero-tag-more.is-visible { opacity: 1; transform: translateY(0); }
+          </style>
+          <div class="hero-tag hero-tag-toggle" role="button" tabindex="0" aria-expanded="false" aria-controls="heroTargetRoles">
+            <i class="fa-solid fa-bolt"></i> Open to backend / full-stack / AI automation opportunities <span class="hero-tag-caret" aria-hidden="true">▾</span>
           </div>
+          <div class="hero-tag-slot">
+            <div class="hero-tag-more" id="heroTargetRoles">Target Roles: Senior Laravel Backend, Full-Stack (Laravel + Vue) &amp; AI Automation • Location: Ahmedabad (Hybrid/Onsite) or Remote</div>
+          </div>
+          <script>
+            (function () {
+              var badge = document.querySelector('.hero-tag-toggle');
+              var slot = document.querySelector('.hero-tag-slot');
+              var more = document.querySelector('.hero-tag-more');
+              if (!badge || !slot || !more) return;
+              more.style.display = 'block';
+              more.style.visibility = 'hidden';
+              var h = more.offsetHeight;
+              more.style.visibility = '';
+              more.style.display = '';
+              slot.style.height = h + 'px';
+              var gap = parseFloat(window.getComputedStyle(badge).marginBottom) || 0;
+              badge.style.marginBottom = Math.max(0, gap - h) + 'px';
+              function toggle() {
+                var open = badge.getAttribute('aria-expanded') === 'true';
+                badge.setAttribute('aria-expanded', open ? 'false' : 'true');
+                if (open) {
+                  more.classList.remove('is-visible');
+                  window.setTimeout(function () {
+                    if (badge.getAttribute('aria-expanded') !== 'true') more.classList.remove('is-open');
+                  }, 180);
+                } else {
+                  more.classList.add('is-open');
+                  window.requestAnimationFrame(function () {
+                    window.requestAnimationFrame(function () { more.classList.add('is-visible'); });
+                  });
+                }
+              }
+              badge.addEventListener('click', toggle);
+              badge.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+              });
+            })();
+          </script>
           <h1 class="hero-title">
             PHP / Laravel<br />
             <span class="typed-wrap"><span class="gradient-text" id="typed">Backend Developer</span><span class="cursor">|</span></span>
@@ -21,9 +68,9 @@
             <!-- <a href="img/Jayesh_CV.pdf" class="btn btn-glow-cv" download="Jayesh_CV.pdf"><i class="fa-solid fa-file-arrow-down"></i>Download CV</a> -->
           </div>
           <div class="hero-stats">
-            <div class="stat-item"><span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span><p>Years of Backend Development</p></div>
-            <div class="stat-item"><span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span><p>Projects Shipped</p></div>
-            <div class="stat-item"><span class="stat-num" data-count="50">0</span><span class="stat-plus">+</span><p>REST APIs Built</p></div>
+            <div class="stat-item"><span class="stat-num" data-count="8">0</span><span class="stat-plus">+</span><p>Years of Backend Development</p></div>
+            <div class="stat-item"><span class="stat-num" data-count="30">0</span><span class="stat-plus">+</span><p>Projects Shipped</p></div>
+            <div class="stat-item"><span class="stat-num" data-count="220">0</span><span class="stat-plus">+</span><p>REST APIs Built</p></div>
           </div>
         </div>
         <div class="col-lg-5 d-none d-lg-block" data-reveal data-reveal-delay="150">
@@ -37,6 +84,8 @@
               <p><span class="t-cyan">✓</span> <span class="t-sym">Laravel</span> framework loaded&nbsp;<span class="t-gray">v11.x</span></p>
               <p><span class="t-cyan">✓</span> <span class="t-sym">MySQL</span> connected&nbsp;&nbsp;&nbsp; <span class="t-gray">12 schema tables</span></p>
               <p><span class="t-cyan">✓</span> <span class="t-sym">Redis</span> cache linked&nbsp;&nbsp; <span class="t-gray">session + queue</span></p>
+              <p><span class="t-cyan">✓</span> <span class="t-sym">n8n webhook</span> &amp; <span class="t-sym">LLM</span> pipeline connected</p>
+              <p><span class="t-yellow">▶</span> docker + queue:work + redis <span class="t-green">active</span></p>
               <p><span class="t-yellow">▶</span> api&nbsp;&nbsp;: <span class="t-green">190</span> routes&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;tests: <span class="t-green">342 passing</span></p>
               <p><span class="t-yellow">▶</span> p95&nbsp;: <span class="t-green">38ms</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;uptime: <span class="t-green">99.97%</span></p>
               <div class="tick-row">

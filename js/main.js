@@ -174,7 +174,7 @@
   var typedEl = document.getElementById("typed");
   var typedWrap = typedEl ? typedEl.closest(".typed-wrap") : null;
   var heroTitle = typedWrap ? typedWrap.closest(".hero-title") : null;
-  var roles = ["Backend Developer", "Laravel Specialist", "API Architect", "Database Designer", "Full-Stack Engineer"];
+  var roles = ["Backend Developer", "AI Automation", "API Architect", "Database Designer", "Full-Stack Engineer"];
   var ri = 0, ci = 0, deleting = false;
   function typeLoop() {
     if (!typedEl) return;

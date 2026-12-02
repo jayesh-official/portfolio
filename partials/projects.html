@@ -8,7 +8,10 @@
 
       <ul class="nav nav-pills project-tabs" id="projectTabs" role="tablist" data-reveal>
         <li class="nav-item" role="presentation">
-          <button class="project-tab active" id="tab-media" data-bs-toggle="pill" data-bs-target="#pane-media" type="button" role="tab" aria-controls="pane-media" aria-selected="true"><i class="fa-solid fa-newspaper"></i> Media</button>
+          <button class="project-tab active" id="tab-ai" data-bs-toggle="pill" data-bs-target="#pane-ai" type="button" role="tab" aria-controls="pane-ai" aria-selected="true"><i class="fa-solid fa-robot"></i> AI Automation</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="project-tab" id="tab-media" data-bs-toggle="pill" data-bs-target="#pane-media" type="button" role="tab" aria-controls="pane-media" aria-selected="false"><i class="fa-solid fa-newspaper"></i> Media</button>
         </li>
         <li class="nav-item" role="presentation">
           <button class="project-tab" id="tab-ecommerce" data-bs-toggle="pill" data-bs-target="#pane-ecommerce" type="button" role="tab" aria-controls="pane-ecommerce" aria-selected="false"><i class="fa-solid fa-cart-shopping"></i> Ecommerce</button>
@@ -26,8 +29,47 @@
 
       <div class="tab-content" id="projectTabContent">
 
+        <!-- AI AUTOMATION -->
+        <div class="tab-pane fade show active" id="pane-ai" role="tabpanel" aria-labelledby="tab-ai">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4 d-flex">
+              <article class="project-card w-100">
+                <div class="project-top g-1"><i class="fa-solid fa-robot"></i><span class="project-tag">AI AUTOMATION</span></div>
+                <div class="project-body">
+                  <h4>Multi-Channel AI Support Chatbot</h4>
+                  <p>Context-aware support chatbot with prompt guardrails, conversation memory, and automated ticket escalation.</p>
+                  <div class="project-meta"><span class="mini-chip">Laravel 12</span><span class="mini-chip">PHP 8.x</span><span class="mini-chip">OpenAI / Gemini API</span><span class="mini-chip">MySQL</span><span class="mini-chip">Redis</span><span class="mini-chip">REST API</span></div>
+                  <!-- <div class="project-links"><a href="#" class="btn btn-sm btn-glow-ghost" onclick="return false;"><i class="fa-solid fa-play"></i> Demo</a><a href="#" class="btn btn-sm btn-ghost" onclick="return false;"><i class="fa-brands fa-github"></i> Code</a></div> -->
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 d-flex">
+              <article class="project-card w-100">
+                <div class="project-top g-2"><i class="fa-solid fa-diagram-project"></i><span class="project-tag">AI AUTOMATION</span></div>
+                <div class="project-body">
+                  <h4>n8n Enterprise Workflow Engine</h4>
+                  <p>Automated business pipelines syncing CRM leads, smart email triage, and ERP database records.</p>
+                  <div class="project-meta"><span class="mini-chip">n8n</span><span class="mini-chip">Laravel 12</span><span class="mini-chip">Webhooks</span><span class="mini-chip">REST API</span><span class="mini-chip">Docker</span><span class="mini-chip">MySQL</span><span class="mini-chip">AWS</span></div>
+                  <!-- <div class="project-links"><a href="#" class="btn btn-sm btn-glow-ghost" onclick="return false;"><i class="fa-solid fa-play"></i> Demo</a><a href="#" class="btn btn-sm btn-ghost" onclick="return false;"><i class="fa-brands fa-github"></i> Code</a></div> -->
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 d-flex">
+              <article class="project-card w-100">
+                <div class="project-top g-3"><i class="fa-solid fa-file-lines"></i><span class="project-tag">AI AUTOMATION</span></div>
+                <div class="project-body">
+                  <h4>Automated Document &amp; Form Extraction</h4>
+                  <p>Intelligent PDF/form parsing pipeline extracting structured data via LLM APIs into ERP systems.</p>
+                  <div class="project-meta"><span class="mini-chip">Laravel 12</span><span class="mini-chip">LLM Integration</span><span class="mini-chip">Queue Workers</span><span class="mini-chip">MySQL</span><span class="mini-chip">Redis</span><span class="mini-chip">AWS</span></div>
+                  <!-- <div class="project-links"><a href="#" class="btn btn-sm btn-glow-ghost" onclick="return false;"><i class="fa-solid fa-play"></i> Demo</a><a href="#" class="btn btn-sm btn-ghost" onclick="return false;"><i class="fa-brands fa-github"></i> Code</a></div> -->
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
         <!-- MEDIA -->
-        <div class="tab-pane fade show active" id="pane-media" role="tabpanel" aria-labelledby="tab-media">
+        <div class="tab-pane fade" id="pane-media" role="tabpanel" aria-labelledby="tab-media">
           <div class="row g-4">
             <div class="col-md-6 col-lg-4 d-flex">
               <article class="project-card w-100">

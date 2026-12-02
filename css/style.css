@@ -192,6 +192,18 @@ body {
   padding-top: 0;
   padding-bottom: 0;
 }
+.navbar-brand .brand-name {
+  font-weight: 700;
+  background: var(--accent-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .navbar-brand .brand-name { font-size: clamp(1rem, 4vw, 1.25rem); white-space: nowrap; }
+}
 .nav-link {
   color: var(--muted) !important;
   font-weight: 500;
@@ -718,6 +730,7 @@ body {
 }
 .tech-item:hover i { color: var(--green); text-shadow: 0 0 18px rgba(43,230,167,0.7); }
 .tech-item:nth-last-child(-n+3) { margin-bottom: 16px; }
+.tech-item.tech-item-same { margin-bottom: 0; }
 .tech-item::before {
   content: attr(data-tooltip);
   display: none;
